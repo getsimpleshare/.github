@@ -25,4 +25,4 @@
 
 - **Website:** [https://simplessapp.vercel.app](https://simplessapp.vercel.app)
 - **Privacy Policy:** [https://simplessapp.vercel.app/privacy](https://simplessapp.vercel.app/privacy)
-- **Contact:** mauryaabhay518@gmail.com
+- **Contact:** mauryaabhay518@outlook.com
