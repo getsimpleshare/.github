@@ -1,8 +1,7 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/getsimpleshare/.github/main/profile/simpleshare_logo.png" alt="SimpleShare" width="88" height="88" />
-
-# SimpleShare
+<h1>
+  <img src="https://raw.githubusercontent.com/getsimpleshare/.github/main/profile/simpleshare_logo.png" alt="SimpleShare" width="46" height="46" align="absmiddle" />
+  &nbsp;SimpleShare
+</h1>
 
 **Share files across nearby devices without internet, cloud uploads, or accounts.**
 
@@ -16,17 +15,15 @@
   </a>
   &nbsp;
   <a href="https://simplessapp.vercel.app">
-    <img src="https://raw.githubusercontent.com/getsimpleshare/.github/main/profile/website-badge.svg" alt="Official Website" height="48" />
+    <img src="https://raw.githubusercontent.com/getsimpleshare/.github/main/profile/website-badge.svg?v=2" alt="Official Website" height="48" />
   </a>
 </p>
-
-</div>
 
 ---
 
 ## About
 
-**SimpleShare** is a fast, private, cross-platform local-network file sharing app. Devices on the same Wi-Fi, mobile hotspot, or USB tethering network discover each other automatically and transfer files, folders, and text directly over local HTTPâ€”with zero external servers.
+**SimpleShare** is a fast, private, cross-platform local-network file sharing app. Devices on the same Wi-Fi, mobile hotspot, or USB tethering network discover each other automatically and transfer files, folders, and text directly over local HTTP—with zero external servers.
 
 ## Supported Platforms
 
